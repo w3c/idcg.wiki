@@ -74,6 +74,11 @@ Early on a few women in standards organizations started showing up to conference
 * What conferences and events do we all show up to?
 * What messages do we take to those events?
 
+Messages:
+* our community must be diverse enough to represent a broad range of societal needs
+* by having diverse presence and participation, we increase the potential of the Web to reflect the full richness of the world
+* ...
+
 ## Open office hours
 Volunteers could make time in their schedule to talk with people from under-represented groups about participating at the W3C.
 
