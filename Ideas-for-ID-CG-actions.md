@@ -11,7 +11,7 @@ Could we extend the diversity fund to include things like:
 * costs for internet (do they need access to a better connection/plan for the duration of the meetings, are they maybe using an internet café or cellular service?)
 
 ## Invited Expert (IE) waiver programme
-The IE waiver programme is supported by W3C organisations on an "opt-in/opt-out" basis upon paying their TPAC registration fee, and aims to waive the registration fees for TPAC for all IE. 
+The IE waiver programme is supported by W3C organisations on an "opt-in/opt-out" basis upon paying their TPAC registration fee, and aims to waive the TPAC registration fees for all IE. 
 
 ## IE sponsorship
 * we already allow for "observers" for non-members to join in on meetings as a recruitment strategy
