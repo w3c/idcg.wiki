@@ -52,6 +52,12 @@ There are many reading lists with useful resources for learning about racism, it
 * We can let W3C colleagues know about discussions within the ID CG.
 * We could encourage discussions in other W3C settings like TPAC.
 
+## Terminology review
+We could launch a review of W3C documentation and policies, and ask the
+W3C team to do the same internally, to look for instances where the
+words and phrases used could be changed to be more diversity friendly.
+
+
 ## Participation
 * Can we provide resources to help Advisory Committee (AC) representatives to nominate diverse participants to W3C?
 
