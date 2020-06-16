@@ -66,6 +66,8 @@ W3C does not hire people very often but our member organisations do.
 * Do hiring managers know where/how to increase the diversity of candidates?
 * Could that information be shared?
 
+When W3C does hire, do hiring managers know where/how to increase the diversity of candidates?
+
 ## Outreach
 Early on a few women in standards organizations
     > started showing up to conferences such as the Grace Hopper Conference on Women and Computing, and talking to women engineers about what's so compelling about working in standards organizations. They had not heard of these opportunities from their managers or colleagues, and it took some spreading the word. Maybe finding different venues and talking about participation in standards organizations would be relevant around
