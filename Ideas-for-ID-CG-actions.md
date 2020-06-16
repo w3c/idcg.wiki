@@ -69,9 +69,7 @@ W3C does not hire people very often but our member organisations do.
 When W3C does hire, do hiring managers know where/how to increase the diversity of candidates?
 
 ## Outreach
-Early on a few women in standards organizations
-    > started showing up to conferences such as the Grace Hopper Conference on Women and Computing, and talking to women engineers about what's so compelling about working in standards organizations. They had not heard of these opportunities from their managers or colleagues, and it took some spreading the word. Maybe finding different venues and talking about participation in standards organizations would be relevant around
-    > race as well.
+Early on a few women in standards organizations started showing up to conferences such as the Grace Hopper Conference on Women and Computing, and talking to women engineers about what's so compelling about working in standards organizations. They had not heard of these opportunities from their managers or colleagues, and it took some spreading the word. Maybe finding different venues and talking about participation in standards organizations would be relevant around race as well.
      
 * What conferences and events do we all show up to?
 * What messages do we take to those events?
@@ -85,4 +83,4 @@ Volunteers could make time in their schedule to talk with people from under-repr
 * Could we look at other intersectional issues, for instance the intersection of racial and cultural issues with disability can doubly disenfranchise people from the training and mentoring opportunities that help bring people into the field. 
 
 ## International contexts
-Anti-black racism is an issue in many countries especially at this moment, and needs focused attention. But we should probably also continue to work on how this fits within broader diversity issues that that W3C has worked on worldwide.
+Anti-black racism is an issue in many countries especially at this moment [document started in June 2020], and needs focused attention. But we should probably also continue to work on how this fits within broader diversity issues that W3C has worked on worldwide.
