@@ -80,7 +80,7 @@ Messages:
 * ...
 
 ## Open office hours
-Volunteers could make time in their schedule to talk with people from under-represented groups about participating at the W3C.
+Volunteers could make time in their schedule for ["Open office hours"](https://github.com/w3c/idcg/blob/master/office-hours.html) (see [current draft](http://htmlpreview.github.io/?https://github.com/w3c/idcg/blob/master/office-hours.html)) to talk with people from under-represented groups about participating at the W3C.
 
 ## Work areas
 * Are there areas of work we're missing, like race bias in AI for example?
