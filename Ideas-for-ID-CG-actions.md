@@ -1,7 +1,7 @@
 Existing and new ideas on ways to improve diversity at W3C.
 
 ## Diversity fund
-The diversity fund is supported by donations from W3C member organisations and enables people from groups that are under-represented at W3C to attend TPAC.
+The diversity fund is supported by donations from W3C member organisations and enables people from groups that are under-represented at W3C to participate in [TPAC ](https://www.w3.org/2002/09/TPOverview.html).
 
 ## Extend the diversity fund
 Could we extend the diversity fund to include things like:
