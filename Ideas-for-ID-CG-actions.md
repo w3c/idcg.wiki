@@ -5,7 +5,7 @@ The diversity fund is supported by donations from W3C member organisations and e
 
 ## Extend the diversity fund
 Could we extend the diversity fund to include things like:
-	* travel
+* travel
 * equipment (webcam, microphone)
 * child/elder care
 * costs for internet (do they need access to a better connection/plan for the duration of the meetings, are they maybe using an internet café or cellular service?)
