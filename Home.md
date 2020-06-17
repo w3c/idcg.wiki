@@ -1,4 +1,5 @@
 # ID CG wiki
-Welcome to the idcg wiki!
 
-* [Ideas for ID CG actions](ideas-for-idcg-actions)
+Welcome to the wiki of the W3C Inclusion and Diversity Community Group (ID CG).
+
+* [Ideas for ID CG actions](Ideas-for-ID-CG-actions)
