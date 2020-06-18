@@ -16,6 +16,8 @@ The IE waiver programme is supported by W3C organisations on an "opt-in/opt-out"
 ## IE sponsorship
 * we already allow for "observers" for non-members to join in on meetings as a recruitment strategy
 * could we create a mechanism for sponsoring individuals to participate in F2F meetings, TPAC, or WGs who aren't affiliated to a member
+* actually pay people from under-represented groups for their engineering time contributing to working groups *and community groups* (and make it very straightforward to bring these people in as IEs where necessary)
+* pay for IE's expenses associated with working group or community group participation (e.g. equipment, services or software costs, or associated costs such as childcare)
 * reach out and invite people from the community to participate if they have interest, or introduce new people to the standards process.
 
 ## Mentoring
