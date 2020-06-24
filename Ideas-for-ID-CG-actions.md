@@ -41,6 +41,7 @@ Early on a few women in standards organizations started showing up to conference
 * Could we partner with other organisations to support them, ask for their support etc.?
 
 ### Open office hours
+Lead: Léonie Watson
 Volunteers could make time in their schedule for ["Open office hours"](https://github.com/w3c/idcg/blob/master/office-hours.html) (see [current draft](http://htmlpreview.github.io/?https://github.com/w3c/idcg/blob/master/office-hours.html)) to talk with people from under-represented groups about participating at the W3C.
 
 ### Promote ID CG discussions
