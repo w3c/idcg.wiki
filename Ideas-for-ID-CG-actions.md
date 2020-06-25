@@ -1,7 +1,7 @@
 Existing and new ideas on ways to improve diversity at W3C.
 ## How we can offer more support
 
-@chaals is going to try and work on this.
+(volunteers: @chaals)
 
 ### Diversity fund
 The diversity fund is supported by donations from W3C member organisations and enables people from groups that are under-represented at W3C to participate in [TPAC ](https://www.w3.org/2002/09/TPOverview.html).
@@ -16,7 +16,7 @@ Can we extend the diversity fund to cover:
 The IE waiver programme is supported by W3C organisations on an "opt-in/opt-out" basis upon paying their TPAC registration fee, and aims to waive the TPAC registration fees for all IE.
 
 ## How we can make W3C more welcoming
-(volunteers: Tzviya)
+(volunteers: Tzviya, Tess)
 ### Group welcomes
 * explainers for every group that are regularly updated, written in plain language
 * simplify and clarify the W3C homepages to be clear about our purpose and our work
@@ -55,6 +55,7 @@ Volunteers could make time in their schedule for ["Open office hours"](https://g
 
 
 ## How we can do more to avoid discrimination
+(volunteers: Tess)
 ### Equity Review Board (ERB)
 I have a new suggestion (sorry for increasing the length of the list) that comes from Quincy Brown, co-founder of blackcomputeHER.org and lead signatory
 of "An open letter and call to action to the computing community from Black in Computing and Our Allies." She wrote this [thoughtful introduction](https://medium.com/@quincykbrown/on-being-black-in-computing-during-these-days-54e049d56987
