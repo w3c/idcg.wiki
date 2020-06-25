@@ -16,6 +16,7 @@ Can we extend the diversity fund to cover:
 The IE waiver programme is supported by W3C organisations on an "opt-in/opt-out" basis upon paying their TPAC registration fee, and aims to waive the TPAC registration fees for all IE.
 
 ## How we can make W3C more welcoming
+(volunteers: Tzviya)
 ### Group welcomes
 * explainers for every group that are regularly updated, written in plain language
 * simplify and clarify the W3C homepages to be clear about our purpose and our work
@@ -32,6 +33,7 @@ Useful post from [hbr.org](https://hbr.org/2019/09/to-build-an-inclusive-culture
 The CEPC sets out expectations for the W3C community, and the [proposed CEPC draft](https://www.w3.org/2020/05/CEPC) includes more detail on racism than the original version.
   
 ## How we can do more outreach
+(volunteers: Tzviya)
 ### Outreach message
 Early on a few women in standards organizations started showing up to conferences such as the Grace Hopper Conference on Women and Computing, and talking to women engineers about what's so compelling about working in standards organizations. They had not heard of these opportunities from their managers or colleagues, and it took some spreading the word. Maybe finding different venues and talking about participation in standards organizations would be relevant around race as well.
 * What conferences and events do we all show up to?
@@ -54,7 +56,7 @@ Volunteers could make time in their schedule for ["Open office hours"](https://g
 
 ## How we can do more to avoid discrimination
 ### Equity Review Board (ERB)
-I have a new suggestion (sorry for increasing the length of the list) that comes from Quncy Brown, co-founder of blackcomputeHER.org and lead signatory
+I have a new suggestion (sorry for increasing the length of the list) that comes from Quincy Brown, co-founder of blackcomputeHER.org and lead signatory
 of "An open letter and call to action to the computing community from Black in Computing and Our Allies." She wrote this [thoughtful introduction](https://medium.com/@quincykbrown/on-being-black-in-computing-during-these-days-54e049d56987
 ), which
 mentions the idea of an ERB, equity review board.
