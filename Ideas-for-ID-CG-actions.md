@@ -1,8 +1,6 @@
 Existing and new ideas on ways to improve diversity at W3C.
 ## How we can offer more support
-
-(volunteers: @chaals)
-
+(Volunteers: Dan, Wendy R, Chaals)
 ### Diversity fund
 The diversity fund is supported by donations from W3C member organisations and enables people from groups that are under-represented at W3C to participate in [TPAC ](https://www.w3.org/2002/09/TPOverview.html).
 Can we extend the diversity fund to cover:
@@ -33,7 +31,7 @@ Useful post from [hbr.org](https://hbr.org/2019/09/to-build-an-inclusive-culture
 The CEPC sets out expectations for the W3C community, and the [proposed CEPC draft](https://www.w3.org/2020/05/CEPC) includes more detail on racism than the original version.
   
 ## How we can do more outreach
-(volunteers: Tzviya)
+(volunteers: Tzviya, Judy, Barb, Léonie)
 ### Outreach message
 Early on a few women in standards organizations started showing up to conferences such as the Grace Hopper Conference on Women and Computing, and talking to women engineers about what's so compelling about working in standards organizations. They had not heard of these opportunities from their managers or colleagues, and it took some spreading the word. Maybe finding different venues and talking about participation in standards organizations would be relevant around race as well.
 * What conferences and events do we all show up to?
@@ -46,16 +44,15 @@ Early on a few women in standards organizations started showing up to conference
 * Could we partner with other organisations to support them, ask for their support etc.?
 
 ### Open office hours
-Lead: Léonie Watson
+(Volunteers: Léonie)
 Volunteers could make time in their schedule for ["Open office hours"](https://github.com/w3c/idcg/blob/master/office-hours.html) (see [current draft](http://htmlpreview.github.io/?https://github.com/w3c/idcg/blob/master/office-hours.html)) to talk with people from under-represented groups about participating at the W3C.
 
 ### Promote ID CG discussions
 * We can let W3C colleagues know about discussions within the ID CG.
 * We could encourage discussions in other W3C settings like TPAC.
 
-
 ## How we can do more to avoid discrimination
-(volunteers: Tess)
+(volunteers: Tess, Judy)
 ### Equity Review Board (ERB)
 I have a new suggestion (sorry for increasing the length of the list) that comes from Quincy Brown, co-founder of blackcomputeHER.org and lead signatory
 of "An open letter and call to action to the computing community from Black in Computing and Our Allies." She wrote this [thoughtful introduction](https://medium.com/@quincykbrown/on-being-black-in-computing-during-these-days-54e049d56987
@@ -73,9 +70,8 @@ We could launch a review of W3C documentation and policies, and ask the
 W3C team to do the same internally, to look for instances where the
 words and phrases used could be changed to be more diversity friendly.
 
-
-
 ## How we can share more information
+(Volunteers: Judy)
 ### Reading lists
 There are many reading lists with useful resources for learning about racism, it can also be useful to look at the intersection of racism and technology such as this from [Venture Beat](https://venturebeat.com/2020/06/02/some-essential-reading-and-research-on-race-and-technology/).
 
@@ -86,7 +82,6 @@ There are many reading lists with useful resources for learning about racism, it
 ### Using the right language
 Knowing the right language to use in relation to disability, race, gender identity etc. can be difficult.
 * Could we provide some resources around the correct language to use?
-
 
 ### Participation
 * Can we provide resources to help Advisory Committee (AC) representatives to nominate diverse participants to W3C?
