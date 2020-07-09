@@ -5,10 +5,11 @@ Existing and new ideas on ways to improve diversity at W3C.
 The diversity fund is supported by donations from W3C member organisations and enables people from groups that are under-represented at W3C to participate in [TPAC ](https://www.w3.org/2002/09/TPOverview.html).
 Can we extend the diversity fund to cover:
 * Paying for people's time to contribute to W3C activities
-* Travel and accomodation beyond TPAC
+* Travel and accommodation beyond TPAC
 * Expenses for equipment needed to participate (webcam, headset etc.)
 * Expenses for services (cell phone, internet etc.)
-* Child or elder care.
+* Child, elder, or personal care
+We also propose to create a longer-term fund for participation in working/community groups, F2F meetings, and other events to cover some of these expenses.
 
 ### Invited Expert (IE) waiver programme
 The IE waiver programme is supported by W3C organisations on an "opt-in/opt-out" basis upon paying their TPAC registration fee, and aims to waive the TPAC registration fees for all IE.
@@ -85,6 +86,7 @@ Knowing the right language to use in relation to disability, race, gender identi
 
 ### Participation
 * Can we provide resources to help Advisory Committee (AC) representatives to nominate diverse participants to W3C?
+* Encourage member organizations and existing members to invite members of their companies to attend with them
 
 ### Hiring
 W3C does not hire people very often but our member organisations do.
