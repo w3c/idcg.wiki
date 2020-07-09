@@ -33,6 +33,7 @@ Running inclusive meetings:
 * can we do more? Are there ways to make new members more comfortable from the start, and can chairs receive training on how to do that? Useful post from [hbr.org](https://hbr.org/2019/09/to-build-an-inclusive-culture-start-with-inclusive-meetings)
 
 Mentoring:
+* Note: W3C has had "buddies" for TPAC and AC meetings in the past. What can we learn from that? How might we extend it, &/or modify it while tings are virtual?
 * Could we extend the idea of the diversity fund and IE sponsorships to include coaching, mentoring, partnering and support opportunities with local community organizations that could help feed a pipeline of engagement?
 
 [Code of Ethics and Professional Conduct (CEPC)](https://www.w3.org/2020/05/CEPC):
