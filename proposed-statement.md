@@ -13,9 +13,7 @@ However, while we believe the web is for everyone, many aspects of who we are an
 As an organization, W3C believes that Black Lives Matter. We also stand in support of our indigenous colleagues, colleagues of color, LGBTQI+ colleagues,
 and colleagues with disabilities.
 
-We strongly believe in our core tenet, and in order to confirm that belief, W3C commits to take actions in the areas of learning, messaging, outreach and inreach, creating a welcoming environment, supporting 
-     > participants, technical development, governance, and continuous 
-     > improvement.
+We strongly believe in our core tenet, and in order to confirm that belief, W3C commits to take actions in the areas of learning, messaging, outreach and inreach, creating a welcoming environment, supporting participants, technical development, governance, and continuous improvement.
 
 These are the actions we are taking:
 *insert list of actions we decide on*
