@@ -15,7 +15,7 @@ We also propose to create a longer-term fund for participation in working/commun
 The IE waiver programme is supported by W3C organisations on an "opt-in/opt-out" basis upon paying their TPAC registration fee, and aims to waive the TPAC registration fees for all IE.
 
 ## How we can make W3C more welcoming
-(volunteers: Tzviya, Tess, Barb, Shawn)
+(volunteers: Tzviya, Tess, Barb, Shawn, wseltzer)
 ### Group welcomes
 * explainers for every group that are regularly updated, written in plain language
 * simplify and clarify the W3C homepages to be clear about our purpose and our work
