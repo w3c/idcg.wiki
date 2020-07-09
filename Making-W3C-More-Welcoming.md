@@ -39,8 +39,8 @@ Mentoring:
 * Ensure all involved with W3C are aware of this.
 
 Drafts from the now nascent Working Group Effectiveness Task Force:
-* [https://github.com/w3c/wg-effectiveness/blob/master/welcome_members.md Welcome to new members]
-* [https://github.com/w3c/wg-effectiveness/blob/master/chair_emails.md Welcome to chairing]
+* [Welcome to new members](https://github.com/w3c/wg-effectiveness/blob/master/welcome_members.md)
+* [Welcome to chairing](https://github.com/w3c/wg-effectiveness/blob/master/chair_emails.md)
 
 
 
