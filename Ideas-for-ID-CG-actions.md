@@ -16,21 +16,9 @@ The IE waiver programme is supported by W3C organisations on an "opt-in/opt-out"
 
 ## How we can make W3C more welcoming
 (volunteers: Tzviya, Tess, Barb, Shawn, wseltzer)
-### Group welcomes
-* explainers for every group that are regularly updated, written in plain language
-* simplify and clarify the W3C homepages to be clear about our purpose and our work
 
-### Running inclusive meetings
-* we do many "inclusive" things already by running mainly virtual meetings, using the queue system, and making our meeting minutes public
-* can we do more? Are there ways to make new members more comfortable from the start, and can chairs receive training on how to do that?
-Useful post from [hbr.org](https://hbr.org/2019/09/to-build-an-inclusive-culture-start-with-inclusive-meetings)
+**Info moved to [Making W3C More Welcoming](https://github.com/w3c/idcg/wiki/Making-W3C-More-Welcoming).**
 
-### Mentoring
-* Could we extend the idea of the diversity fund and IE sponsorships to include coaching, mentoring, partnering and support opportunities with  local community organisations that could help feed a pipeline of engagement?
-
-### Code of Ethics and Professional Conduct (CEPC)
-The CEPC sets out expectations for the W3C community, and the [proposed CEPC draft](https://www.w3.org/2020/05/CEPC) includes more detail on racism than the original version.
-  
 ## How we can do more outreach
 (volunteers: Tzviya, Judy, Barb, Léonie)
 ### Outreach message
