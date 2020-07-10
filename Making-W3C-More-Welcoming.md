@@ -8,6 +8,8 @@
 
 **_Proposal:_ This group mostly focuses on the Participants for now, and offers a few suggestions at the Member-level when they come up.**
 
+** There are many drafts and proposals from the WG Effectiveness Task Force that have never been implemented. See [repo](https://github.com/w3c/wg-effectiveness).
+
 ## Action: Group Welcomes
 
 * Welcome e-mail to new participants. [welcome e-mail example (EOWG).](https://lists.w3.org/Archives/Public/public-wai-cc/2020Jun/0005.html). [WG Effectiveness TF draft](https://github.com/w3c/wg-effectiveness/blob/master/welcome_members.md)<br>_Options:_
