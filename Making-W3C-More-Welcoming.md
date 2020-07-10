@@ -3,7 +3,7 @@
 **Terminology and Roles:**
 * "Member" is an organization, and the primary contact is usually the AC Rep.
    * W3C Staff has an activity on welcoming new Members and improving Member relations.
-* "Participant" is an individual (sometimes employed by a Member, sometimes not)
+* "Participant" is an individual (sometimes employed by a Member, sometimes not) in a WG, IG, CG
    * Participant welcomes is currently the responsibility of Group Chairs and Staff Contacts. _(is that correct?)
 
 **_Proposal:_ This group mostly focuses on the Participants for now, and offers a few suggestions at the Member-level when they come up.**
