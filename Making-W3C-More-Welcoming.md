@@ -1,4 +1,12 @@
-(volunteers: Tzviya, Shawn, Tess, Barb, Wendy)
+(volunteers: Tzviya, Shawn, Tess, Barb, Wendy S.)
+
+**Terminology and Roles:**
+* "Member" is an organization, and the primary contact is usually the AC Rep.
+   * W3C Staff has an activity on welcoming new Members and improving Member relations.
+* "Participant" is an individual (sometimes employed by a Member, sometimes not)
+   * Participant welcomes is currently the responsibility of Group Chairs and Staff Contacts. _(is that correct?)
+
+**_Proposal:_ This group mostly focuses on the Participants for now, and offers a few suggestions at the Member-level when they come up.**
 
 ## Action: Group Welcomes
 
@@ -22,7 +30,7 @@
 
 <hr>
 
-## Other Info
+## Other Ideas and Info
 
 Group welcomes:
 * explainers for every group that are regularly updated, written in plain language
@@ -33,7 +41,7 @@ Running inclusive meetings:
 * can we do more? Are there ways to make new members more comfortable from the start, and can chairs receive training on how to do that? Useful post from [hbr.org](https://hbr.org/2019/09/to-build-an-inclusive-culture-start-with-inclusive-meetings)
 
 Mentoring:
-* Note: W3C has had "buddies" for TPAC and AC meetings in the past. What can we learn from that? How might we extend it, &/or modify it while tings are virtual?
+* Note: W3C has had "buddies" for TPAC and AC meetings in the past. What can we learn from that? How might we extend it, &/or modify it while things are virtual?
 * Could we extend the idea of the diversity fund and IE sponsorships to include coaching, mentoring, partnering and support opportunities with local community organizations that could help feed a pipeline of engagement?
 
 [Code of Ethics and Professional Conduct (CEPC)](https://www.w3.org/2020/05/CEPC):
@@ -42,6 +50,9 @@ Mentoring:
 Drafts from the now nascent Working Group Effectiveness Task Force:
 * [Welcome to new members](https://github.com/w3c/wg-effectiveness/blob/master/welcome_members.md)
 * [Welcome to chairing](https://github.com/w3c/wg-effectiveness/blob/master/chair_emails.md)
+
+New member gatherings:
+* What might we want to do in non-face-to-face times, and later in face-to-face times
 
 
 
