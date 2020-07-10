@@ -10,7 +10,7 @@
 
 ## Action: Group Welcomes
 
-* Welcome e-mail to new participants. [welcome e-mail example (EOWG).](https://lists.w3.org/Archives/Public/public-wai-cc/2020Jun/0005.html)<br>_Options:_
+* Welcome e-mail to new participants. [welcome e-mail example (EOWG).](https://lists.w3.org/Archives/Public/public-wai-cc/2020Jun/0005.html). [WG Effectiveness TF draft](https://github.com/w3c/wg-effectiveness/blob/master/welcome_members.md)<br>_Options:_
    1. Provide a template that each group customizes?
    2. Provide a form that pulls info (e.g., Chairs names) and is sent automatically?
 
