@@ -20,7 +20,7 @@
    1. Provide a template that each group customizes?
    2. Provide a form that pulls info (e.g., meeting time)?
 
-* General participation info page(s), on IRC, @@, ... [Zakim IRC info example.](https://www.w3.org/2001/12/zakim-irc-bot)
+* General participation info page(s), on IRC, GitHub, ... [Zakim IRC info example.](https://www.w3.org/2001/12/zakim-irc-bot)
 
 * Orientation meeting. Encourage Chairs, staff contact, or other group participant to have welcoming orientation meeting with new participants.
    * Provide brief notes on what to include. _(e.g., for EOWG orientation meetings, we talk about things like respecting different perspectives and patience with the process of getting consensus. We answer their questions. We tell them the EOWG is very welcoming to new participants and have empathy for what it's like to be new to the group and W3C, and we encourage them to feel comfortable being new and asking questions.)_
