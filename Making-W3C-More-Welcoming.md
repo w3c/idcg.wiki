@@ -16,6 +16,8 @@ Volunteers: Tzviya, Shawn, Tess, Barb, Wendy S., (Karen) ?Naomi
 
 
 ### Action 1: New Group Participant welcome e-mails
+Tracked in #19
+
 Workplan:
 * Gather examples
 * Request SysTeam to set up specific Join e-mails per group [Shawn]
@@ -31,6 +33,8 @@ Examples:
 * ...
 
 ### Action 2: Group-specific participation info pages 
+Tracked in #20
+
 Workplan:
 * Gather examples
 * Write template & get feedback
@@ -42,6 +46,8 @@ Examples:
 * ...
 
 ### Action 3: Improve general participation info
+Tracked in #21
+
 Topics to cover: IRC, GitHub, ...
 
 Current pages:
