@@ -13,6 +13,6 @@ We have identified a number of actions under the following themes:
 * [How we can share more information](https://github.com/w3c/idcg/labels/share%20more%20information)
 
 
-We began by collecting [ideas for ID CG actions](Ideas-for-ID-CG-actions), but actions have since been transferred to individual issues.
+We began by collecting [ideas for ID CG actions](Ideas-for-ID-CG-actions), but individual actions have since been converted into [issues](https://github.com/w3c/idcg/issues).
 
 There is additional information available for [making W3C More Welcoming](https://github.com/w3c/idcg/wiki/Making-W3C-More-Welcoming)
