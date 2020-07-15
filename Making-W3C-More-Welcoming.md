@@ -1,4 +1,4 @@
-Volunteers: Tzviya, Shawn, Tess, Barb, Wendy S., (Karen) ?Naomi
+Volunteers: Tzviya, Shawn, Tess, Barb, Wendy S., (Karen) Naomi
 
 ## Current Work
 * Action 1: New Group Participant welcome e-mails
