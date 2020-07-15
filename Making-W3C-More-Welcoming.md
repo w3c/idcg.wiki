@@ -79,7 +79,8 @@ Current pages:
 **Mentoring:**
 
 * Note: W3C has had "buddies" for TPAC and AC meetings in the past. What can we learn from that? How might we extend it, &/or modify it while things are virtual?
-> W3C received good feedbacks from the "buddied" AC Rep in the past. They all appreciated the way of welcoming at the first AC Meeting.
+>For physical meetings: W3C received good feedbacks from the "buddied" AC Rep in the past. They all appreciated the way of welcoming at the first AC Meeting.
+
 > W3C still has the "buddies" system at physical AC Meetings. Member Relations assigns W3C Team as "buddy" to AC Rep who participates AC Meeting for the first time. We couldn't assign "buddy" 100% sometimes as there weren't many W3C Teams participating in Spring AC Meeting, and because TPAC AC Meeting overlapped with group meetings. I'd really appreciate it if we could get some help from "W3C Experienced" people for assigning "buddy" when we don't have enough team, but is that possible?
 
 * Short-term "mentoring" for specific situations can be handled through "Office Hours"
