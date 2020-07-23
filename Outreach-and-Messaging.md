@@ -23,6 +23,7 @@ The **Inclusion and Diversity Community Group (IDCG)** has identified **Outreach
 * (DRAFT) Reach out to communities of color with regard to the potential relevance of W3C work, the opportunity to provide input on W3C priorities and to engage with W3C in developing web standards, and W3C's commitment to ensure that it becomes a more welcoming environment for communities of color. Review and update W3C messaging to be more inclusive, and to support more effective outreach to communities of color. 
 
 ## IDCG Outreach and Messaging potential sub-actions and/or related actions in other areas of IDCG work.
+This is a DRAFT preliminary list of potential sub-actions in the outreach and messaging area of IDCG work, needing review and confirmation by IDCG participants in these activities.
 Sources of action ideas in this table: 
 * [https://github.com/w3c/idcg/wiki/Ideas-for-ID-CG-actions](https://github.com/w3c/idcg/wiki/Ideas-for-ID-CG-actions)
 * [https://lists.w3.org/Archives/Public/public-idcg/2020Jul/0013.html](https://lists.w3.org/Archives/Public/public-idcg/2020Jul/0013.html)
