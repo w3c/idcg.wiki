@@ -1,10 +1,11 @@
-# IDCG Actions -- Outreach and Messaging -- Overview
+# IDCG Actions: Outreach and Messaging
 
-The Inclusion and Diversity Community Group (IDCG) has identified **Outreach** and **Messaging** as two of many areas in which W3C can improve its activities in support of Black Lives Matter, as well as diversity issues generally. Following are some outreach- and messaging- related proposed activities that came up in early IDCG discussions and in suggestions on the IDCG mailing list. 
+## Overview: 
+The **Inclusion and Diversity Community Group (IDCG)** has identified **Outreach** and **Messaging** as two of many areas in which W3C can improve its activities in support of Black Lives Matter, as well as diversity issues generally. Following are some outreach- and messaging- related proposed activities that came up in early IDCG discussions and in suggestions on the IDCG mailing list. 
 
 ## Status: 
-* Suggested activities are preliminary and under exploration. Some activities in this section may overlap with activities in one or two other areas of planned IDCG activities, and those overlaps may need to be sorted out; or some areas of work may be complementary. 
-* Sub-actions and task assignments are preliminary and need review and confirmation. 
+* Suggested activities are preliminary and under exploration. Some activities in this section may overlap with activities in one or two other areas of planned IDCG activities, and those overlaps may need to be sorted out. 
+* Sub-actions and task assignments below are preliminary and need review and confirmation. 
 
 ## Volunteers for Outreach and/or Messaging activities
 (Incomplete list, check against [recent meeting minutes](https://www.w3.org/2020/07/16-idcg-minutes.html#t05) and/or original Wiki action item edit history)
@@ -15,16 +16,16 @@ The Inclusion and Diversity Community Group (IDCG) has identified **Outreach** a
 * (Gather other names from earlier meeting notes and earlier action item list)
 
 ## Reference Statement, currently under W3C Advisory Committee review: 
-* [https://www.w3.org/2002/09/wbs/33280/blm-statement/](https://www.w3.org/2002/09/wbs/33280/blm-statement/)
+* Member-visible link for now: [https://www.w3.org/2002/09/wbs/33280/blm-statement/](https://www.w3.org/2002/09/wbs/33280/blm-statement/)
 * phrase from the draft statement encompassing types of actions IDCG has expressed interest in pursuing: "**...W3C commits to take actions in the areas of learning, messaging, outreach, creating a welcoming environment, supporting participants, technical development, governance, and continuous improvement.**"
 
-## Outreach Goals:
+## Goals of Outreach and Messaging:
 * (DRAFT) Reach out to communities of color with regard to the potential relevance of W3C work, the opportunity to provide input on W3C priorities and to engage with W3C in developing web standards, and W3C's commitment to ensure that it becomes a more welcoming environment for communities of color. Review and update W3C messaging to be more inclusive, and to support more effective outreach to communities of color. 
 
 ## IDCG Outreach and Messaging potential sub-actions and/or related actions in other areas of IDCG work.
 Sources of action ideas in this table: 
-* [https://lists.w3.org/Archives/Public/public-idcg/2020Jul/0013.html](https://lists.w3.org/Archives/Public/public-idcg/2020Jul/0013.html)
 * [https://github.com/w3c/idcg/wiki/Ideas-for-ID-CG-actions](https://github.com/w3c/idcg/wiki/Ideas-for-ID-CG-actions)
+* [https://lists.w3.org/Archives/Public/public-idcg/2020Jul/0013.html](https://lists.w3.org/Archives/Public/public-idcg/2020Jul/0013.html)
 
 | Task        | Person           | GH Issue|
 | ------------- |:-------------| -----|
