@@ -40,6 +40,8 @@ Sources of action ideas in this table:
 | Encourage W3C Member organizations to nominate diverse representatives to W3C work | Jeff, Coralie, others? | GH issues #?
 | Offer open office hours for input, exploration, support, mentoring | (under another area of activities? | GH issue #?
 | Reach in, to engage W3C Membership and participants in IDCG and DEI activities | Who? | [GH issue 13](https://github.com/w3c/idcg/issues/13) 
+| Reach out to Engineering Groups as well, that are focusing on welcoming | Barbara? | GH Issue? 
+| "Outreach and Messaging" should coordinate with "Welcoming" | Person? | GH Issue? 
 
 ## Participating in IDCG Outreach and Messaging activities
 * How to join this work: @@@@
