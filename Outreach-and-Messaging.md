@@ -1,6 +1,6 @@
 # IDCG Actions: Outreach and Messaging
 
-Overview - Status - Participants - Draft Statement - Goals - Sub-Actions - Discussion - Meetings - Contacts
+[Overview](https://github.com/w3c/idcg/wiki/Outreach-and-Messaging#overview) - [Status](https://github.com/w3c/idcg/wiki/Outreach-and-Messaging#overview)- Participants - Draft Statement - Goals - Sub-Actions - Discussion - Meetings - Contacts
 
 ## Overview: 
 The **Inclusion and Diversity Community Group (IDCG)** has identified **Outreach** and **Messaging** as two of many areas in which W3C can improve its activities in support of Black Lives Matter, as well as diversity issues generally. Following are some outreach- and messaging- related proposed activities that came up in early IDCG discussions and in suggestions on the IDCG mailing list. 
