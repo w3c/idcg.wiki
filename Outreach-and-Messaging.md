@@ -30,6 +30,7 @@ Sources of action ideas in this table:
 
 | Task        | Person           | GH Issue|
 | ------------- |:-------------| -----|
+| Develop a messaging plan for W3C BLM's statement | Coralie | GH Issue #?
 | Develop list of relevant conferences to reach out to | who? | [GH issue #2](https://github.com/w3c/idcg/issues/2) 
 | Develop outreach messaging for conferences | who? | GH issue?
 | Develop list of potential organizations to partner with | who? | GH Issue?
