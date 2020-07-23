@@ -10,7 +10,10 @@ Tracked in #9
 ## How we can make W3C more welcoming
 **Info moved to [Making W3C More Welcoming](https://github.com/w3c/idcg/wiki/Making-W3C-More-Welcoming).**
 
-## How we can do more outreach
+## How we can do more outreach and improve messaging
+
+Information for these topics are moving to [Outreach and Messaging Wiki sub-page](https://github.com/w3c/idcg/wiki/Outreach-and-Messaging) including the following previously identified action items:  
+
 ### Outreach message
 Tracked in #10
 
