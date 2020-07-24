@@ -18,7 +18,7 @@ Suggested activities are preliminary and under exploration. * Actions and assign
 
 ## Statement 
 * Member-visible link to DRAFT: [https://www.w3.org/2002/09/wbs/33280/blm-statement/](https://www.w3.org/2002/09/wbs/33280/blm-statement/)
-* Phrase from draft statement encompassing types of actions IDCG has expressed interest in pursuing: "**__...W3C commits to take actions in the areas of learning, messaging, outreach, creating a welcoming environment, supporting participants, technical development, governance, and continuous improvement.__**". 
+* Actions IDCG has expressed interest in pursuing: "**__...W3C commits to take actions in the areas of learning, messaging, outreach, creating a welcoming environment, supporting participants, technical development, governance, and continuous improvement.__**". 
 
 ## Goals
 * (DRAFT) Provide resources and opportunities for the W3C Community to learn more about diversity, equity and inclusion (DEI) in the tech field, with a timely focus on issues relating to Black Lives Matter.
