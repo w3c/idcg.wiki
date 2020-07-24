@@ -28,8 +28,8 @@ This is a DRAFT list of potential sub-actions for learning and discussion, needi
 * [https://github.com/w3c/idcg/wiki/Ideas-for-ID-CG-actions](https://github.com/w3c/idcg/wiki/Ideas-for-ID-CG-actions)
 * [https://lists.w3.org/Archives/Public/public-idcg/2020Jul/0013.html](https://lists.w3.org/Archives/Public/public-idcg/2020Jul/0013.html)
 
-| Task        | Person           | GH Issue|
-| ------------- |:-------------| -----|
+| Task        | Person        | Milestone    | GH Issue|
+| ------------- |:-------------| -----| -----|
 | Curate a reading and watching list for BLM and DEI at W3C | Tzviya | GH Issue #?
 | Promote discussions on BLM and DEI topics at W3C events such as TPAC | Coralie? Judy? | GH Issue #?
 | Compile mini-collections of resources to recommend to groups in W3C Space  |  Who?  | GH Issue #?
