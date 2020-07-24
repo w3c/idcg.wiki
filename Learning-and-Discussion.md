@@ -30,10 +30,10 @@ This is a DRAFT list of potential sub-actions for learning and discussion, needi
 
 | Task        | Person        | Milestone    | GH Issue|
 | ------------- |:-------------| -----| -----|
-| Curate a reading and watching list for BLM and DEI at W3C | Tzviya | GH Issue #?
-| Promote discussions on BLM and DEI topics at W3C events such as TPAC | Coralie? Judy? | GH Issue #?
-| Compile mini-collections of resources to recommend to groups in W3C Space  |  Who?  | GH Issue #?
-| Provide updates to W3C Membership as to available learning resources | Coralie? W3C Newsletter? | GH Issue #?
+| Curate a reading and watching list for BLM and DEI at W3C | Tzviya | 2020 Q3? | GH Issue #?
+| Promote discussions on BLM and DEI topics at W3C events such as TPAC | Coralie? | 2020 Q3? | GH Issue #?
+| Compile mini-collections of resources to recommend to groups in W3C Space  |  Who?  | 2020 Q4?  |GH Issue #?
+| Provide updates to W3C Membership as to available learning resources | Coralie? W3C Newsletter? | 2020 Q4 Start?  | GH Issue #?
 
 ## Discussion
 * Are the right people listed here? Anyone other interested in joining? Anyone we want to reach out to?  
