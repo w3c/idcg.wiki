@@ -10,11 +10,7 @@ Suggested activities are preliminary and under exploration. * Actions and assign
 
 ## Participants
 (Incomplete list, check against [recent meeting minutes](https://www.w3.org/2020/07/16-idcg-minutes.html#t05) and/or original Wiki action item edit history)
-* Tzviya Siegman
-* Judy Brewer
-* Annette?
-* Leonie? 
-* Coralie? 
+Tzviya Siegman, Judy Brewer, Annette?, Leonie?, Coralie? 
 
 ## Statement 
 * Member-visible link to DRAFT: [https://www.w3.org/2002/09/wbs/33280/blm-statement/](https://www.w3.org/2002/09/wbs/33280/blm-statement/)
