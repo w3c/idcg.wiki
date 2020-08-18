@@ -3,14 +3,11 @@
 [Overview](https://github.com/w3c/idcg/wiki/Learning-and-Discussion#overview) - [Status/Outcomes](https://github.com/w3c/idcg/wiki/Learning-and-Discussion#status) - [Participants](https://github.com/w3c/idcg/wiki/Learning-and-Discussion#participants) - [Statement](https://github.com/w3c/idcg/wiki/Learning-and-Discussion#statement) - [Goals](https://github.com/w3c/idcg/wiki/Learning-and-Discussion#goals) - [Sub-Actions](https://github.com/w3c/idcg/wiki/Learning-and-Discussion#sub-actions) - [Discussion](https://github.com/w3c/idcg/wiki/Learning-and-Discussion#discussion) - [Meetings](https://github.com/w3c/idcg/wiki/Learning-and-Discussion#meetings) - [Contacts](https://github.com/w3c/idcg/wiki/Learning-and-Discussion#contacts)
 
 ## Overview
-The **Inclusion and Diversity Community Group (IDCG)** has identified learning an area in which W3C can improve its activities in support of Black Lives Matter, as well as diversity issues generally. Discussions have come up as a complement to learning. Following are proposed as well as in-progress activities from IDCG discussions and mailing list suggestions. 
+The **Inclusion and Diversity Community Group (IDCG)** has identified learning as an area in which W3C can improve its activities in support of Black Lives Matter and diversity issues generally. Discussions are a useful complement to learning. Following are related activities from IDCG discussions and mailing list suggestions. 
 
 ## Status and outcomes
-Suggested activities are preliminary and under exploration. 
-### Status, next steps
-* Actions and assignments below need review, confirmation of volunteers, timelines and/or progress notes
-### Outcomes: 
-* [Reading list](https://github.com/w3c/PWETF/blob/master/ReferencesAndResources.md) started, and partially populated.
+* Status: Actions and assignments are preliminary and need review, confirmation of volunteers, timelines and/or progress notes
+* Outcomes: [Reading list](https://github.com/w3c/PWETF/blob/master/ReferencesAndResources.md) started, partially populated. 
 
 ## Participants
 (Incomplete list, check against [recent meeting minutes](https://www.w3.org/2020/07/16-idcg-minutes.html#t05) and/or original Wiki action item edit history)
