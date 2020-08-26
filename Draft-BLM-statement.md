@@ -6,7 +6,7 @@ The web is for everyone.
 
 This is the first design principle of W3C. It has guided our work since 1994 when W3C was founded.
 
-The web enables people to communicate, and it creates opportunities for commerce, entertainment, and knowledge sharing. One of W3C’s goals is to make sure that everyone can contribute to and benefit from the web, no matter who they are, where they come from, or what kind of technology they use.
+The web enables people to communicate, and it creates opportunities for commerce, entertainment, collaboration, and knowledge sharing. One of W3C’s goals is to make sure that everyone can contribute to and benefit from the web, no matter who they are, where they come from, or what kind of technology they use.
 
 Much of the work the W3C community does reinforces this idea, including our reviews of accessibility, security, privacy, and internationalization. However, while we aspire to create a web that is for everyone, we recognize that until our community is truly diverse, our work cannot fully reflect or serve the global community.
 
