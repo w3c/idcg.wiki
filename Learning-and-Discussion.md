@@ -28,7 +28,7 @@ This is a DRAFT list of potential sub-actions for learning and discussion, needi
 | Task        | Person        | Milestone    | GH Issue|
 | ------------- |:-------------| -----| -----|
 | Curate a [reading and watching list for BLM and DEI](https://github.com/w3c/PWETF/blob/master/ReferencesAndResources.md) at W3C | Tzviya | 2020 Q3? | [GH Issue 16](https://github.com/w3c/idcg/issues/16)
-| Promote discussions on BLM and DEI topics at W3C events such as TPAC | Coralie? | 2020 Q3? | GH Issue #?
+| Promote discussions on BLM and DEI topics at W3C events such as TPAC | Coralie? | 2020 Q3? | [GH Issue 13](https://github.com/w3c/idcg/issues/13)
 | Compile mini-collections of resources to recommend to groups in W3C Space  |  Who?  | 2020 Q4?  |GH Issue #?
 | Provide updates to W3C Membership as to available learning resources | Coralie? W3C Newsletter? | 2020 Q4 Start?  | GH Issue #?
 | Provide goal-based training opportunities on CEPC | Judy | 2020 4Q? | GH Issue #?
