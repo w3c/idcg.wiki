@@ -31,7 +31,7 @@ This is a DRAFT list of potential sub-actions for learning and discussion, needi
 | Promote discussions on BLM and DEI topics at W3C events such as TPAC | Coralie? | 2020 Q3? | [GH Issue 13](https://github.com/w3c/idcg/issues/13)
 | Compile mini-collections of resources to recommend to groups in W3C Space  |  Who?  | 2020 Q4?  |GH Issue #?
 | Provide updates to W3C Membership as to available learning resources | Coralie? W3C Newsletter? | 2020 Q4 Start?  | GH Issue #?
-| Provide goal-based training opportunities on CEPC | Judy | 2020 4Q? | GH Issue #?
+| Provide DEI goal-related training opportunities for CEPC | Judy, Tzviya, Jory | 2020 3Q/4Q | GH Issue #?
 
 ## Discussion
 * Are the right people listed here? Anyone other interested in joining? Anyone we want to reach out to?  
